@@ -1,0 +1,54 @@
+name: Hardware Support Request
+description: Request USB-HID LCD support for an additional AIO cooler VID:PID
+title: "[Hardware]: "
+labels: ["hardware-support", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Want CoolerPulse to support another digital AIO cooler display? Share your device's USB-HID details below.
+
+  - type: input
+    id: cooler_model
+    attributes:
+      label: Cooler Brand & Model
+      placeholder: "e.g., Brand X Digital AIO 240/360"
+    validations:
+      required: true
+
+  - type: input
+    id: vid_pid
+    attributes:
+      label: USB VID:PID
+      description: Vendor ID and Product ID from Device Manager (Hardware Ids) or CoolerPulse's HID Device Inspector.
+      placeholder: "e.g., VID_5131&PID_2007 (0x5131:0x2007)"
+    validations:
+      required: true
+
+  - type: input
+    id: usage_page
+    attributes:
+      label: HID Usage Page & Usage
+      description: Usage Page reported by the HID interface (if known).
+      placeholder: "e.g., usage_page=0xFF00, usage=0x0001"
+    validations:
+      required: false
+
+  - type: textarea
+    id: display_details
+    attributes:
+      label: Display Capabilities & OEM Software
+      description: What does the cooler screen display (e.g., 2-digit CPU temp, °C/°F icon, load %), and what OEM software does it ship with?
+      placeholder: |
+        - Display type: 2-digit / 3-digit segmented LCD
+        - OEM software name: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: protocol_notes
+    attributes:
+      label: USB Packet Captures or Protocol Notes (Optional)
+      description: If you have Wireshark/USBPcap HID report captures or packet byte layouts, paste notes or links here.
+    validations:
+      required: false

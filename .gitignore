@@ -1,0 +1,34 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Build & packaging artifacts
+build/
+dist/
+*.spec
+*.exe
+
+# Runtime logs, local overrides & backups
+logs/
+*.log
+*.bak
+.env
+
+# Python caches & test artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Agent, AI rules & IDE metadata
+.agent/
+.agent-rules/
+.gemini/
+.cursor/
+.vscode/
+.idea/
+backend-python.md
+
