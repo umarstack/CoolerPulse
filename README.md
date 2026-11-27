@@ -1,9 +1,9 @@
 # CoolerPulse
 
-[![Release v1.0.0](https://img.shields.io/github/v/release/umerjuttx/CoolerPulse?style=flat-square&color=38BDF8&label=Release)](https://github.com/umerjuttx/CoolerPulse/releases/latest)
-[![Windows Build CI](https://img.shields.io/github/actions/workflow/status/umerjuttx/CoolerPulse/release.yml?style=flat-square&label=Windows%20Build%20CI)](https://github.com/umerjuttx/CoolerPulse/actions/workflows/release.yml)
-[![Downloads](https://img.shields.io/github/downloads/umerjuttx/CoolerPulse/total?style=flat-square&color=22C55E&label=Downloads)](https://github.com/umerjuttx/CoolerPulse/releases)
-[![Windows 10/11](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=flat-square)](https://github.com/umerjuttx/CoolerPulse)
+[![Release v1.0.0](https://img.shields.io/github/v/release/umarstack/CoolerPulse?style=flat-square&color=38BDF8&label=Release)](https://github.com/umarstack/CoolerPulse/releases/latest)
+[![Windows Build CI](https://img.shields.io/github/actions/workflow/status/umarstack/CoolerPulse/release.yml?style=flat-square&label=Windows%20Build%20CI)](https://github.com/umarstack/CoolerPulse/actions/workflows/release.yml)
+[![Downloads](https://img.shields.io/github/downloads/umarstack/CoolerPulse/total?style=flat-square&color=22C55E&label=Downloads)](https://github.com/umarstack/CoolerPulse/releases)
+[![Windows 10/11](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=flat-square)](https://github.com/umarstack/CoolerPulse)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38BDF8?style=flat-square)](LICENSE)
 
 **CoolerPulse** is a fast, crash-free, open-source Windows hardware telemetry dashboard and real-time USB-HID LCD controller for digital AIO liquid coolers (`VID:0x5131 / PID:0x2007`). Built with zero kernel drivers and zero `.NET PerformanceCounter` bloat, it keeps your cooler LCD updated smoothly while running at an **ultra-light ~14 MB System Tray footprint** and near-0% background CPU.
@@ -12,9 +12,9 @@
 
 ## Direct Download (`v1.0.0`)
 
-- **Windows 10 / 11 Standalone Executable:** [Download `CoolerPulse.exe`](https://github.com/umerjuttx/CoolerPulse/releases/latest/download/CoolerPulse.exe)
-- **Checksums:** [Download `SHA256SUMS.txt`](https://github.com/umerjuttx/CoolerPulse/releases/latest/download/SHA256SUMS.txt)
-- **All Releases & Release Notes:** [GitHub Releases](https://github.com/umerjuttx/CoolerPulse/releases)
+- **Windows 10 / 11 Standalone Executable:** [Download `CoolerPulse.exe`](https://github.com/umarstack/CoolerPulse/releases/latest/download/CoolerPulse.exe)
+- **Checksums:** [Download `SHA256SUMS.txt`](https://github.com/umarstack/CoolerPulse/releases/latest/download/SHA256SUMS.txt)
+- **All Releases & Release Notes:** [GitHub Releases](https://github.com/umarstack/CoolerPulse/releases)
 
 ### Verify SHA-256 Integrity (Recommended)
 
@@ -36,7 +36,7 @@ Get-FileHash .\CoolerPulse.exe -Algorithm SHA256
 
 > **USB Relay Safety Note:** Some generic USB relay modules reuse `VID:0x5131 / PID:0x2007`. CoolerPulse strictly restricts HID writes to `usage_page=0xFF00` and provides an **Enable Cooler LCD HID Output** kill-switch inside the **Calibrate** modal so you can disable HID writes completely whenever needed.
 
-Have another digital AIO cooler display you would like supported? Open a [Hardware Support Request](https://github.com/umerjuttx/CoolerPulse/issues/new?template=hardware_support.yml).
+Have another digital AIO cooler display you would like supported? Open a [Hardware Support Request](https://github.com/umarstack/CoolerPulse/issues/new?template=hardware_support.yml).
 
 ---
 
@@ -53,7 +53,7 @@ Have another digital AIO cooler display you would like supported? Open a [Hardwa
 
 ## Quick Start
 
-1. Download **[CoolerPulse.exe](https://github.com/umerjuttx/CoolerPulse/releases/latest/download/CoolerPulse.exe)** and optionally verify its SHA-256 hash.
+1. Download **[CoolerPulse.exe](https://github.com/umarstack/CoolerPulse/releases/latest/download/CoolerPulse.exe)** and optionally verify its SHA-256 hash.
 2. Double-click **`CoolerPulse.exe`** to open the live dashboard and connect automatically to your cooler LCD.
 3. *(Optional)* Enable **`Start with Windows (minimized to tray)`** in the bottom bar for silent boot startup (`--minimized`), and close the window (`X`) anytime to keep your cooler LCD running in the System Tray.
 
@@ -95,7 +95,7 @@ python -m venv .venv
 
 - **Security & Hardware Safety:** See [SECURITY.md](SECURITY.md) for read-only telemetry guarantees, strict HID isolation, and private vulnerability reporting.
 - **Release History:** See [CHANGELOG.md](CHANGELOG.md).
-- **Bug Reports & Hardware Requests:** Use the structured templates in [GitHub Issues](https://github.com/umerjuttx/CoolerPulse/issues).
+- **Bug Reports & Hardware Requests:** Use the structured templates in [GitHub Issues](https://github.com/umarstack/CoolerPulse/issues).
 
 ---
 
